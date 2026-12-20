@@ -1,0 +1,17 @@
+CERBERUS | Public demonstration
+Source status:
+  market-demo: fresh | 2026-12-20T20:41:23+00:00
+  operations-demo: fresh | 2026-12-20T20:41:23+00:00
+Briefing:
+  - Sample market data: weekly research notes [fresh]
+  - Sample market data: monitoring status [fresh]
+  - Sample logistics: port operations update [fresh]
+
+CERBERUS | Public demonstration
+Source status:
+  market-demo: cached | 2026-12-20T20:41:23+00:00
+  operations-demo: cached | 2026-12-20T20:41:23+00:00
+Briefing:
+  - Sample market data: weekly research notes [cached]
+  - Sample market data: monitoring status [cached]
+  - Sample logistics: port operations update [cached]
